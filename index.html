@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestion du matériel scolaire</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Firebase SDK -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth.js"></script>
+</head>
+<body class="bg-slate-100 min-h-screen p-4">
+  <h1 class="text-2xl font-bold text-center text-blue-700">Gestion du matériel scolaire</h1>
+
+  <div id="app">
+    <p>Connectez-vous et commencez à gérer les bâtiments, salles et matériels.</p>
+  </div>
+
+  <script>
+    // 🔹 Config Firebase (à remplacer avec ton projet)
+    const firebaseConfig = {
+      apiKey: "TON_API_KEY",
+      authDomain: "TON_PROJET.firebaseapp.com",
+      projectId: "TON_PROJET"
+    };
+
+    const app = firebase.initializeApp(firebaseConfig);
+    const db = firebase.firestore();
+
+    console.log("Firebase ready!", db);
+  </script>
+</body>
+</html>
